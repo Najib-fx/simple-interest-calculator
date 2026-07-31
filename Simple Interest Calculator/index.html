@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interest Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="simple-Interest-Calculator">
+            <div class="SI-property principal">
+                <h1 class="heading">
+                    Principal:
+                </h1>
+                <input type="number" id="principal">
+            </div>
+            <div class="SI-property rate">
+                <h1 class="heading">
+                    Rate:
+                </h1>
+                <input type="number" id="rate" min="1" max="100">
+            </div>
+            <div class="SI-property time-in-years">
+                <h1 class="heading">
+                    Time in Years:
+                </h1>
+                <input type="number" id="time-in-years">
+            </div>
+            <button>Calculate</button>
+            <div class="answer"></div>
+        </div>
+        <!-- <div class="test">            
+            <div class="names">
+                <h1>Principal</h1>
+                <h1>Principal1</h1>
+                <h1>Principal2</h1>
+            </div>
+            <div class="inputs">
+                <input type="number" id="" placeholder="1">
+                <input type="number" id="" placeholder="2">
+                <input type="number" id="" placeholder="3">
+            </div>
+        </div> -->
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
